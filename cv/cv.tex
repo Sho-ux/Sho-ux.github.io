@@ -1,0 +1,60 @@
+\documentclass[uplatex,a4paper]{jsarticle}
+\usepackage[haranoaji]{pxchfon}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[dvipdfmx]{graphicx}
+\usepackage{lmodern}
+\usepackage[top=20truemm,bottom=20truemm,left=22truemm,right=22truemm]{geometry}
+\usepackage{enumitem,bm}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage[dvipdfmx,colorlinks=true,linkcolor=accent,urlcolor=accent]{hyperref}
+\usepackage[normalem]{ulem}  % \uline for author name underline
+
+% ---- Colors ----
+\definecolor{accent}{RGB}{20, 80, 160}
+\definecolor{dimgray}{RGB}{100, 100, 100}
+
+% ---- Section style (matches PDF: bold color + rule) ----
+\titleformat{\section}
+  {\large\bfseries\color{accent}}
+  {}
+  {0pt}
+  {}
+  [{\color{accent}\titlerule[0.6pt]}]
+\titlespacing{\section}{0pt}{1.25em}{0.45em}
+
+% ---- List style ----
+\setlist[enumerate]{
+  label={[\arabic*]},
+  leftmargin=2.8em,
+  itemsep=0.45em,
+  parsep=0pt,
+  topsep=0.4em
+}
+
+% ---- Shorthand: underline own name ----
+\newcommand{\me}[1]{\uline{#1}}
+
+\input{updated.tex}
+\begin{document}
+\raggedright
+\raggedbottom
+\interlinepenalty=10000 % Keep each bibliography item together across pages
+\noindent
+{\color{accent}\LARGE\bfseries 研究業績一覧}\quad{\LARGE\bfseries 佐々木\,翔矢}
+
+\smallskip
+\noindent{\color{dimgray}\hrule}
+\smallskip
+\noindent{\small\color{dimgray}
+  \href{mailto:shoya.sasaki@keio.jp}{shoya.sasaki@keio.jp}
+  \enspace|\enspace
+  慶應義塾大学大学院 理工学研究科
+  \enspace|\enspace
+  最終更新日：\updatedate
+  \par\href{https://sho-ux.github.io/}{https://sho-ux.github.io/}
+}
+\medskip
+\input{publications.tex}
+\end{document}

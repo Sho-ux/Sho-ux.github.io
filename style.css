@@ -241,3 +241,15 @@ html[lang="en"] [data-en] { display: revert; }
   .pub { grid-template-columns: 1fr; gap: 6px; }
   .pub-year { padding-top: 0; }
 }
+
+/* BibTeX-generated research outputs */
+.pub-group { margin: 0 0 24px; }
+.pub-group-title { font-size: 1rem; color: var(--ink); font-weight: 600; margin: 0 0 8px; }
+details.pub-group { border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+details.pub-group summary { cursor: pointer; padding: 13px 16px; color: var(--ink); font-weight: 600; }
+details.pub-group summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+details.pub-group .pub { margin: 0 16px; }
+details.pub-group .pub:last-child { border-bottom: 0; }
+.pub-count { font-family: var(--mono); font-size: .78rem; color: var(--ink-faint); margin-left: .5rem; font-weight: 400; }
+.pub-title, .pub-venue { overflow-wrap: anywhere; }
+@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }

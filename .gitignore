@@ -1,0 +1,29 @@
+# Local OS/editor files
+.DS_Store
+*.swp
+*~
+.vscode/
+.idea/
+# Local notes or source documents (do not publish)
+private/
+# Python caches / environments
+__pycache__/
+*.py[cod]
+.venv/
+# TeX auxiliary files (the final PDF is tracked)
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.dvi
+*.xdv
+*.bbl
+*.bcf
+*.blg
+*.run.xml
+*.fls
+*.fdb_latexmk
+*.synctex
+*.synctex.gz
